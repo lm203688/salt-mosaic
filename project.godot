@@ -1,0 +1,36 @@
+; Engine configuration file.
+; Hidden Ones: The Salt Mosaic - Godot 4.8 block-mosaic story puzzle.
+
+config_version=5
+
+[application]
+
+config/name="Hidden Ones: The Salt Mosaic"
+run/main_scene="res://scenes/Main.tscn"
+config/description="A story-rich mosaic mystery on Carrow Strand. On one storm night in 1906, mosaic conservator Iris Calloway sets twenty-four eight-by-eight panels of salt glass and uncovers what St. Meren's Abbey buried in 1876."
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/icon="res://assets/icon.png"
+boot_splash/bg_color=Color(0.014, 0.024, 0.036, 1)
+boot_splash/show_image=false
+
+[display]
+
+window/size/viewport_width=360
+window/size/viewport_height=640
+window/size/window_width_override=720
+window/size/window_height_override=1280
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=1
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.014, 0.024, 0.036, 1)
